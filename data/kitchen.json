@@ -12,36 +12,6 @@
       "chef": "Thomas"
     },
     {
-      "name": "番茄牛肉",
-      "category": "热菜",
-      "description": "汤汁拌饭一绝。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "糖醋里脊",
-      "category": "热菜",
-      "description": "酸甜开胃，外酥里嫩。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "洋葱牛肉",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
       "name": "彩椒牛肉",
       "category": "热菜",
       "description": "红黄彩椒配嫩滑牛肉，色香味俱全。",
@@ -52,160 +22,60 @@
       "chef": "Y"
     },
     {
-      "name": "彩椒鸡丁",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "蘑菇鸡丁",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "洋葱炒蛋",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "青椒炒蛋",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "胡萝卜炒蛋",
-      "category": "热菜",
-      "description": "非常下饭。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
       "name": "牛排",
       "category": "热菜",
       "description": "肉质鲜嫩多汁，搭配酱汁和蔬菜，口感丰富。",
-      "image": "",
+      "image": "images/steak-broccoli.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
       "chef": ""
     },
     {
-      "name": "黑椒三文鱼",
+      "name": "香酥炸鸡块",
       "category": "热菜",
-      "description": "三文鱼肉质鲜美，搭配黑椒酱汁，口感丰富。",
-      "image": "",
+      "description": "外皮金黄酥脆，挤点柠檬汁更解腻。",
+      "image": "images/crispy-chicken-bites.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
       "chef": ""
     },
-
-
-
-
-
-
-
-
-
     {
-      "name": "白糖西红柿",
-      "category": "凉菜",
-      "description": "蒜香爽脆，开胃必点。",
-      "image": "",
+      "name": "红烧肉",
+      "category": "热菜",
+      "description": "肥而不腻，入口即化，酱汁浓亮。",
+      "image": "images/braised-pork-belly.jpg",
       "spicy": 0,
       "signature": false,
-      "available": false,
+      "available": true,
       "chef": ""
     },
-
-
-
-
-
-
-
-
-
-
-
     {
-      "name": "紫菜蛋花汤",
-      "category": "汤羹",
-      "description": "清淡暖胃，五分钟上桌。",
-      "image": "",
+      "name": "地三鲜",
+      "category": "热菜",
+      "description": "茄子、土豆、青椒，东北家常下饭菜。",
+      "image": "images/di-san-xian.jpg",
       "spicy": 0,
       "signature": false,
-      "available": false,
+      "available": true,
       "chef": ""
     },
-
-
-
-
-
-
-
-
-
-
     {
       "name": "葱油拌面",
       "category": "主食",
       "description": "葱香扑鼻，简单美味。",
-      "image": "",
+      "image": "images/soy-noodles-greens.jpg",
       "spicy": 0,
       "signature": true,
       "available": true,
       "chef": "Thomas"
     },
     {
-      "name": "方飞卧",
+      "name": "酱油炒面",
       "category": "主食",
-      "description": "汤汁浓郁。",
-      "image": "",
-      "spicy": 0,
-      "signature": true,
-      "available": true,
-      "chef": "Leon"
-    },
-    {
-      "name": "披萨",
-      "category": "主食",
-      "description": "薄底脆皮，芝士拉丝。",
-      "image": "",
-      "spicy": 0,
-      "signature": false,
-      "available": true,
-      "chef": ""
-    },
-    {
-      "name": "白米饭",
-      "category": "主食",
-      "description": "中国人的主食。",
-      "image": "",
+      "description": "包菜、鸡肉、香菇一起大火快炒，酱香十足。",
+      "image": "images/soy-fried-noodles.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
@@ -215,7 +85,7 @@
       "name": "蛋炒饭",
       "category": "主食",
       "description": "粒粒分明，锅气十足。",
-      "image": "",
+      "image": "images/egg-fried-rice.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
@@ -224,59 +94,28 @@
     {
       "name": "意大利面",
       "category": "主食",
-      "description": "",
-      "image": "",
+      "description": "培根碎配帕玛森芝士，蛋黄酱汁裹满每一根面。",
+      "image": "images/pancetta-pasta.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
       "chef": ""
     },
     {
-      "name": "布格麦饭",
+      "name": "奶油蘑菇火腿意面",
       "category": "主食",
-      "description": "",
-      "image": "",
+      "description": "奶油酱汁浓郁，蘑菇和火腿丁满满一盘。",
+      "image": "images/mushroom-ham-pasta.jpg",
       "spicy": 0,
       "signature": false,
       "available": true,
       "chef": ""
     },
-
-
-
-
-
-
-
-
-
-
-
-    {
-      "name": "酸奶冰沙",
-      "category": "甜品",
-      "description": "需要提前一天预约。",
-      "image": "",
-      "spicy": 0,
-      "signature": true,
-      "available": true,
-      "chef": "Leon"
-    },
-
-
-
-
-
-
-
-
-
-
     {
       "name": "Tap Water",
       "category": "饮品",
       "description": "瑞士特产，矿物质丰富。",
-      "image": "",
+      "image": "images/tap-water.jpg",
       "spicy": 0,
       "signature": true,
       "available": true,
