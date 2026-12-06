@@ -1,0 +1,84 @@
+# Pages CMS 后台配置（https://pagescms.org）
+# 登录后即可用表单界面增删改菜品 / 桌游，无需碰代码。
+media:
+  input: images
+  output: images
+
+content:
+  - name: kitchen
+    label: 团团厨房
+    type: file
+    path: data/kitchen.json
+    format: json
+    fields:
+      - { name: intro, label: 厨房简介, type: text }
+      - name: dishes
+        label: 菜品
+        type: object
+        list: true
+        fields:
+          - { name: name, label: 菜名, type: string, required: true }
+          - name: category
+            label: 分类
+            type: select
+            options:
+              values: [热菜, 凉菜, 汤羹, 主食, 甜品, 饮品]
+          - { name: description, label: 介绍, type: text }
+          - { name: image, label: 照片（可不传）, type: image }
+          - name: spicy
+            label: 辣度
+            type: select
+            options:
+              values:
+                - { value: 0, label: 不辣 }
+                - { value: 1, label: 微辣 }
+                - { value: 2, label: 中辣 }
+                - { value: 3, label: 特辣 }
+          - { name: signature, label: 招牌菜, type: boolean }
+          - { name: available, label: 目前可点, type: boolean, default: true }
+          - { name: chef, label: 掌勺人（可不填）, type: string }
+
+  - name: games
+    label: 团团牌局
+    type: file
+    path: data/games.json
+    format: json
+    fields:
+      - { name: intro, label: 牌局简介, type: text }
+      - name: games
+        label: 桌游
+        type: object
+        list: true
+        fields:
+          - { name: name, label: 名称, type: string, required: true }
+          - name: category
+            label: 类型
+            type: select
+            options:
+              values: [策略, 聚会, 卡牌, 合作, 棋类, 麻将扑克]
+          - { name: players, label: 人数（如 3–4 人）, type: string }
+          - { name: duration, label: 时长（如 60 分钟）, type: string }
+          - name: difficulty
+            label: 上手难度
+            type: select
+            options:
+              values:
+                - { value: 1, label: 简单 }
+                - { value: 2, label: 中等 }
+                - { value: 3, label: 烧脑 }
+          - { name: description, label: 介绍, type: text }
+          - { name: image, label: 照片（可不传）, type: image }
+          - { name: favorite, label: 窝主推荐, type: boolean }
+
+  - name: site
+    label: 网站信息
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: name, label: 俱乐部名称, type: string }
+      - { name: tagline, label: 一句话口号, type: string }
+      - { name: intro, label: 简介, type: text }
+      - { name: notice, label: 公告（留空则不显示）, type: string }
+      - { name: comingSoon, label: 筹备中提示（留空则不显示）, type: string }
+      - { name: footer, label: 页脚文字, type: string }

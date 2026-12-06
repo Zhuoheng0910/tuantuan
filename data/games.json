@@ -1,0 +1,65 @@
+{
+  "intro": "桌游都在架子上，新手不用怕，我们包教包会。",
+  "games": [
+    {
+      "name": "卡坦岛",
+      "category": "策略",
+      "players": "3–4 人",
+      "duration": "60–90 分钟",
+      "difficulty": 2,
+      "description": "收集资源、修路建城，顺便和朋友讨价还价。",
+      "image": "",
+      "favorite": true
+    },
+    {
+      "name": "璀璨宝石",
+      "category": "策略",
+      "players": "2–4 人",
+      "duration": "30 分钟",
+      "difficulty": 1,
+      "description": "规则简单，节奏很快，适合热身。",
+      "image": "",
+      "favorite": false
+    },
+    {
+      "name": "UNO",
+      "category": "聚会",
+      "players": "2–10 人",
+      "duration": "15 分钟",
+      "difficulty": 1,
+      "description": "人越多越热闹，友谊的小船说翻就翻。",
+      "image": "",
+      "favorite": false
+    },
+    {
+      "name": "狼人杀",
+      "category": "聚会",
+      "players": "6–12 人",
+      "duration": "40 分钟",
+      "difficulty": 2,
+      "description": "天黑请闭眼，考验演技和口才。",
+      "image": "",
+      "favorite": true
+    },
+    {
+      "name": "麻将",
+      "category": "麻将扑克",
+      "players": "4 人",
+      "duration": "不限",
+      "difficulty": 2,
+      "description": "三缺一的时候请务必联系我们。",
+      "image": "",
+      "favorite": false
+    },
+    {
+      "name": "扑克牌",
+      "category": "麻将扑克",
+      "players": "2–6 人",
+      "duration": "不限",
+      "difficulty": 1,
+      "description": "斗地主、掼蛋、升级，都可以。",
+      "image": "",
+      "favorite": false
+    }
+  ]
+}

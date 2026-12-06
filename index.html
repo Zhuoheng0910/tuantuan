@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>团团窝</title>
+  <meta name="description" content="团团窝 · 团团厨房与团团牌局">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23d9622b'/><text x='50' y='69' font-size='54' text-anchor='middle' fill='%23fff8ec' font-family='serif'>团</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="seal">团</span><span data-site="name">团团窝</span></a>
+    <nav>
+      <a href="#kitchen">团团厨房</a>
+      <a href="#games">团团牌局</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="hero-inner">
+        <div class="seal big">团</div>
+        <h1 data-site="name">团团窝</h1>
+        <p class="tagline" data-site="tagline"></p>
+        <p class="intro" data-site="intro"></p>
+        <p class="notice" id="notice" hidden><span>公告</span><b></b></p>
+        <div class="doors">
+          <a class="door kitchen" href="#kitchen">
+            <span class="door-icon">🍳</span>
+            <strong>团团厨房</strong>
+            <em id="kitchen-count">看看菜单</em>
+          </a>
+          <a class="door games" href="#games">
+            <span class="door-icon">🎲</span>
+            <strong>团团牌局</strong>
+            <em id="games-count">看看桌游</em>
+          </a>
+          <div class="door soon" id="soon" hidden>
+            <span class="door-icon">✨</span>
+            <strong>敬请期待</strong>
+            <em></em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="room kitchen" id="kitchen">
+      <div class="room-head">
+        <p class="eyebrow">TUANTUAN KITCHEN</p>
+        <h2>团团厨房</h2>
+        <p class="room-intro" id="kitchen-intro"></p>
+        <div class="chips" id="kitchen-chips"></div>
+      </div>
+      <div id="kitchen-list" class="list"></div>
+    </section>
+
+    <section class="room games" id="games">
+      <div class="room-head">
+        <p class="eyebrow">TUANTUAN GAME NIGHT</p>
+        <h2>团团牌局</h2>
+        <p class="room-intro" id="games-intro"></p>
+        <div class="chips" id="games-chips"></div>
+      </div>
+      <div id="games-list" class="list"></div>
+    </section>
+  </main>
+
+  <footer><span class="seal">团</span><p data-site="footer"></p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
