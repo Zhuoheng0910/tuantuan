@@ -79,6 +79,19 @@ async function init() {
   document.querySelectorAll('[data-site]').forEach((el) => { el.textContent = site[el.dataset.site] || ''; });
   if (site.name) document.title = site.name;
   if (site.notice) { $('#notice').hidden = false; $('#notice b').textContent = site.notice; }
+  const members = (site.members || []).filter((m) => m && m.name);
+  if (members.length) {
+    $('#members').hidden = false;
+    $('#member-list').innerHTML = members
+      .map((m) => {
+        const src = imgPath(m.photo);
+        const face = src ? `<img src="${esc(src)}" alt="${esc(m.name)}" loading="lazy">` : esc(m.emoji || m.name.slice(0, 1));
+        return `<div class="member"><div class="avatar">${face}</div><div>
+          <div class="member-name"><strong>${esc(m.name)}</strong>${m.role ? `<span>${esc(m.role)}</span>` : ''}</div>
+          ${m.bio ? `<p>${esc(m.bio)}</p>` : ''}</div></div>`;
+      })
+      .join('');
+  }
   if (site.comingSoon) { $('#soon').hidden = false; $('#soon em').textContent = site.comingSoon; }
 
   const dishes = kitchen.dishes || [];

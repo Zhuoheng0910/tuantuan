@@ -1,8 +1,32 @@
 {
   "name": "团团窝",
   "tagline": "用心吃饭，认真玩耍",
-  "intro": "团团窝是我们仨的小俱乐部。饿了有团团厨房，闲了有团团牌局，来之前在群里吱一声就行。",
+  "intro": "Bucheggstrasse 82, 8057 Zurich, Switzerland",
   "notice": "团团窝正式发布啦！",
+  "membersTitle": "三位窝主",
+  "members": [
+    {
+      "name": "Thomas Zhou",
+      "role": "主厨",
+      "bio": "负责团团厨房，拿手菜是番茄牛肉。",
+      "emoji": "👨‍🍳",
+      "photo": ""
+    },
+    {
+      "name": "Y",
+      "role": "牌局主持",
+      "bio": "负责团团牌局，新手教学包在身上。",
+      "emoji": "🎲",
+      "photo": ""
+    },
+    {
+      "name": "Leon Wang",
+      "role": "气氛担当",
+      "bio": "负责招呼朋友，有他在就不会冷场。",
+      "emoji": "🎉",
+      "photo": ""
+    }
+  ],
   "comingSoon": "更多好玩的正在筹备中",
   "footer": "团团窝 · 用心吃饭，认真玩耍"
 }

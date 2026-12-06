@@ -22,7 +22,7 @@
       "favorite": false
     },
     {
-      "name": "UNO",
+      "name": "拉斯维加斯",
       "category": "聚会",
       "players": "2–10 人",
       "duration": "15 分钟",
@@ -49,17 +49,17 @@
       "difficulty": 2,
       "description": "三缺一的时候请务必联系我们。",
       "image": "",
-      "favorite": false
+      "favorite": true
     },
     {
-      "name": "扑克牌",
+      "name": "德州扑克",
       "category": "麻将扑克",
       "players": "2–6 人",
       "duration": "不限",
       "difficulty": 1,
-      "description": "斗地主、掼蛋、升级，都可以。",
+      "description": "德州扑克是最流行的扑克游戏，玩法简单，运气和技巧兼具。",
       "image": "",
-      "favorite": false
+      "favorite": true
     }
   ]
 }

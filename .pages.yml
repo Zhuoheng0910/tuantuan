@@ -55,7 +55,7 @@ content:
             label: 类型
             type: select
             options:
-              values: [策略, 聚会, 卡牌, 合作, 棋类, 麻将扑克]
+              values: [麻将扑克, 策略, 聚会, 卡牌, 合作, 棋类, ]
           - { name: players, label: 人数（如 3–4 人）, type: string }
           - { name: duration, label: 时长（如 60 分钟）, type: string }
           - name: difficulty
@@ -80,5 +80,16 @@ content:
       - { name: tagline, label: 一句话口号, type: string }
       - { name: intro, label: 简介, type: text }
       - { name: notice, label: 公告（留空则不显示）, type: string }
+      - { name: membersTitle, label: 室友介绍标题, type: string }
+      - name: members
+        label: 室友介绍
+        type: object
+        list: true
+        fields:
+          - { name: name, label: 名字, type: string, required: true }
+          - { name: role, label: 身份（如 主厨）, type: string }
+          - { name: bio, label: 一句话介绍, type: text }
+          - { name: emoji, label: 头像表情（没有照片时显示）, type: string }
+          - { name: photo, label: 头像照片（可不传）, type: image }
       - { name: comingSoon, label: 筹备中提示（留空则不显示）, type: string }
       - { name: footer, label: 页脚文字, type: string }
