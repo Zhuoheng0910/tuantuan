@@ -5,7 +5,7 @@
       "name": "白菜鸡腿肉",
       "category": "热菜",
       "description": "甜咸适口，外皮微焦，周师傅保留曲目。",
-      "image": "",
+      "image": "images/IMG_5028.jpg",
       "spicy": 0,
       "signature": true,
       "available": true,
@@ -40,6 +40,16 @@
       "signature": false,
       "available": true,
       "chef": "Leon"
+    },
+    {
+      "name": "彩椒牛肉",
+      "category": "热菜",
+      "description": "红黄彩椒配嫩滑牛肉，色香味俱全。",
+      "image": "images/IMG_5031.jpg",
+      "spicy": 0,
+      "signature": false,
+      "available": true,
+      "chef": "Y"
     },
     {
       "name": "彩椒鸡丁",
@@ -90,6 +100,26 @@
       "signature": false,
       "available": true,
       "chef": "Leon"
+    },
+    {
+      "name": "牛排",
+      "category": "热菜",
+      "description": "肉质鲜嫩多汁，搭配酱汁和蔬菜，口感丰富。",
+      "image": "",
+      "spicy": 0,
+      "signature": false,
+      "available": true,
+      "chef": ""
+    },
+    {
+      "name": "黑椒三文鱼",
+      "category": "热菜",
+      "description": "三文鱼肉质鲜美，搭配黑椒酱汁，口感丰富。",
+      "image": "",
+      "spicy": 0,
+      "signature": false,
+      "available": true,
+      "chef": ""
     },
 
 
@@ -150,6 +180,26 @@
       "signature": true,
       "available": true,
       "chef": "Thomas"
+    },
+    {
+      "name": "方飞卧",
+      "category": "主食",
+      "description": "汤汁浓郁。",
+      "image": "",
+      "spicy": 0,
+      "signature": true,
+      "available": true,
+      "chef": "Leon"
+    },
+    {
+      "name": "披萨",
+      "category": "主食",
+      "description": "薄底脆皮，芝士拉丝。",
+      "image": "",
+      "spicy": 0,
+      "signature": false,
+      "available": true,
+      "chef": ""
     },
     {
       "name": "白米饭",
@@ -228,7 +278,7 @@
       "description": "瑞士特产，矿物质丰富。",
       "image": "",
       "spicy": 0,
-      "signature": false,
+      "signature": true,
       "available": true,
       "chef": ""
     }
