@@ -62,6 +62,16 @@
       "chef": ""
     },
     {
+      "name": "香辣土豆鸡块",
+      "category": "热菜",
+      "description": "鸡块煎得焦香，土豆片吸满辣油，越吃越上头。",
+      "image": "images/spicy-chicken-potatoes.jpg",
+      "spicy": 2,
+      "signature": false,
+      "available": true,
+      "chef": ""
+    },
+    {
       "name": "葱油拌面",
       "category": "主食",
       "description": "葱香扑鼻，简单美味。",
