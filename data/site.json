@@ -7,22 +7,22 @@
   "members": [
     {
       "name": "Thomas Zhou",
-      "role": "主厨",
-      "bio": "负责团团厨房，拿手菜是番茄牛肉。",
+      "role": "",
+      "bio": "“难吃别骂。”",
       "emoji": "👨‍🍳",
       "photo": ""
     },
     {
       "name": "Y",
-      "role": "牌局主持",
-      "bio": "负责团团牌局，新手教学包在身上。",
+      "role": "",
+      "bio": "“Yue（呕吐ing）”",
       "emoji": "🎲",
       "photo": ""
     },
     {
       "name": "Leon Wang",
-      "role": "气氛担当",
-      "bio": "负责招呼朋友，有他在就不会冷场。",
+      "role": "",
+      "bio": "“喜欢您来！”",
       "emoji": "🎉",
       "photo": ""
     }
