@@ -42,6 +42,17 @@
       "favorite": true
     },
     {
+      "name": "血染钟楼",
+      "category": "聚会",
+      "players": "7–16 人",
+      "duration": "60–180 分钟",
+      "difficulty": 3,
+      "description": "说书人主持的阵营推理，人越多越热闹，逻辑越盘越“正确”。",
+      "image": "images/blood-on-the-clocktower.jpg",
+      "favorite": false,
+      "friendFavorite": true
+    },
+    {
       "name": "麻将",
       "category": "麻将扑克",
       "players": "4 人",

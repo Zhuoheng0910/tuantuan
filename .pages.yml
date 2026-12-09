@@ -69,6 +69,7 @@ content:
           - { name: description, label: 介绍, type: text }
           - { name: image, label: 照片（可不传）, type: image }
           - { name: favorite, label: 窝主推荐, type: boolean }
+          - { name: friendFavorite, label: 窝主朋友推荐, type: boolean }
 
   - name: site
     label: 网站信息
