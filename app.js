@@ -35,7 +35,7 @@ function dishCard(d) {
 function gameCard(g) {
   const tags = [g.players, g.duration, LEVEL[Number(g.difficulty)]].filter(Boolean);
   return `<article class="card">
-    ${thumb(g, GAME_ICON[g.category] || '🎲', g.favorite ? '窝主推荐' : '')}
+    ${thumb(g, GAME_ICON[g.category] || '🎲', g.favorite ? '窝主推荐' : g.friendFavorite ? '窝主朋友推荐' : '')}
     <div class="body">
       <div class="title"><h4>${esc(g.name)}</h4></div>
       <p class="desc">${esc(g.description)}</p>
