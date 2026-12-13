@@ -55,7 +55,11 @@
   border: 1px dashed var(--games);
 }
 
-/* 公告标签变成金色 */
+@media (max-width: 400px) {
+  .hero-inner::before { font-size: 12px; letter-spacing: .02em; padding: 5px 12px; white-space: nowrap; }
+}
+
+/* 公告标签换成圣诞红 */
 .notice span { background: var(--kitchen); color: #fff; }
 .notice { border-color: #f0c9c2; }
 
