@@ -12,6 +12,7 @@ const DISH_ICON = { 热菜: '🍳', 凉菜: '🥗', 汤羹: '🍲', 主食: '�
 const GAME_ICON = { 策略: '🧠', 聚会: '🎉', 卡牌: '🃏', 合作: '🤝', 棋类: '♟️', 麻将扑克: '🀄' };
 const SPICY = ['', '🌶️', '🌶️🌶️', '🌶️🌶️🌶️'];
 const LEVEL = { 1: '简单上手', 2: '中等难度', 3: '烧脑' };
+let GAMES = [];
 
 function thumb(item, icon, badge) {
   const src = imgPath(item.image);
@@ -34,13 +35,71 @@ function dishCard(d) {
 
 function gameCard(g) {
   const tags = [g.players, g.duration, LEVEL[Number(g.difficulty)]].filter(Boolean);
-  return `<article class="card">
+  const i = GAMES.indexOf(g);
+  return `<article class="card game-card" data-g="${i}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(g.name)}：查看规则">
     ${thumb(g, GAME_ICON[g.category] || '🎲', g.favorite ? '窝主推荐' : g.friendFavorite ? '窝主朋友推荐' : '')}
     <div class="body">
       <div class="title"><h4>${esc(g.name)}</h4></div>
+      ${g.alias ? `<p class="alias">${esc(g.alias)}</p>` : ''}
       <p class="desc">${esc(g.description)}</p>
       <div class="meta">${tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>
+      <span class="more">查看规则${g.playUrl ? ' · 可线上玩' : ''} ›</span>
     </div></article>`;
+}
+
+// 规则文字：以「- 」开头的行是列表项，以「  · 」开头的行是上一项的子项，其余为普通段落
+function ruleText(text) {
+  let html = '';
+  let inList = false;
+  String(text || '').split('\n').forEach((raw) => {
+    const sub = raw.match(/^\s+[·•]\s*(.*)$/);
+    const li = raw.match(/^\s*-\s+(.*)$/);
+    if (sub && inList) { html = html.replace(/<\/li>$/, `<span class="sub">${esc(sub[1])}</span></li>`); return; }
+    if (li) { if (!inList) { html += '<ul>'; inList = true; } html += `<li>${esc(li[1])}</li>`; return; }
+    if (inList) { html += '</ul>'; inList = false; }
+    if (raw.trim()) html += `<p>${esc(raw.trim())}</p>`;
+  });
+  return inList ? `${html}</ul>` : html;
+}
+
+function openGame(g) {
+  const dlg = $('#game-dialog');
+  const tags = [g.category, g.players, g.duration, LEVEL[Number(g.difficulty)]].filter(Boolean);
+  const src = imgPath(g.image);
+  const rules = (g.rules || []).filter((r) => r && (r.title || r.text));
+  const url = /^https?:\/\//.test(g.playUrl || '') ? g.playUrl : '';
+  dlg.querySelector('.sheet-body').innerHTML = `
+    <div class="sheet-cover">${src ? `<img class="bg" src="${esc(src)}" alt=""><img src="${esc(src)}" alt="${esc(g.name)}">` : `<span>${GAME_ICON[g.category] || '🎲'}</span>`}</div>
+    <div class="sheet-content">
+      <h2 id="game-dialog-title">${esc(g.name)}</h2>
+      ${g.alias ? `<p class="alias">${esc(g.alias)}</p>` : ''}
+      <div class="meta">${tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>
+      ${g.description ? `<p class="lead">${esc(g.description)}</p>` : ''}
+      ${url ? `<a class="play" href="${esc(url)}" target="_blank" rel="noopener">🎮 ${esc(g.playLabel || '线上开玩')} <span aria-hidden="true">↗</span></a>` : ''}
+      ${rules.length
+        ? `<div class="rules">${rules.map((r) => `<section><h3>${esc(r.title)}</h3>${ruleText(r.text)}</section>`).join('')}</div>`
+        : '<p class="empty">详细规则还在整理中，来了我们现场教。</p>'}
+    </div>`;
+  dlg.querySelector('.sheet-body').scrollTop = 0;
+  document.documentElement.classList.add('modal-open');
+  dlg.showModal();
+}
+
+function setupGameDialog() {
+  const dlg = $('#game-dialog');
+  dlg.addEventListener('close', () => document.documentElement.classList.remove('modal-open'));
+  dlg.addEventListener('click', (e) => {
+    if (e.target === dlg || e.target.closest('.sheet-close')) dlg.close(); // 点遮罩或关闭按钮
+  });
+  const list = $('#games-list');
+  const pick = (e) => {
+    const c = e.target.closest('.game-card');
+    if (c && GAMES[c.dataset.g]) openGame(GAMES[c.dataset.g]);
+  };
+  list.addEventListener('click', pick);
+  list.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('game-card')) { e.preventDefault(); pick(e); }
+  });
 }
 
 // 通用：分类筛选 + 分组展示
@@ -95,13 +154,14 @@ async function init() {
   if (site.comingSoon) { $('#soon').hidden = false; $('#soon em').textContent = site.comingSoon; }
 
   const dishes = kitchen.dishes || [];
-  const gameList = games.games || [];
+  const gameList = (GAMES = games.games || []);
   $('#kitchen-intro').textContent = kitchen.intro || '';
   $('#games-intro').textContent = games.intro || '';
   $('#kitchen-count').textContent = `${dishes.length} 道菜`;
   $('#games-count').textContent = `${gameList.length} 款桌游`;
 
   mount({ items: dishes, list: $('#kitchen-list'), chips: $('#kitchen-chips'), order: Object.keys(DISH_ICON), card: dishCard, empty: '菜单还在写，敬请期待。' });
+  setupGameDialog();
   mount({ items: gameList, list: $('#games-list'), chips: $('#games-chips'), order: Object.keys(GAME_ICON), card: gameCard, empty: '桌游还在路上。' });
 }
 
