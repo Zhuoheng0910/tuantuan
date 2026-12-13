@@ -12,6 +12,26 @@
       "chef": "Thomas"
     },
     {
+      "name": "糖醋里脊",
+      "category": "热菜",
+      "description": "酸甜开胃，外酥里嫩。",
+      "image": "images/glazed-chicken-bites.jpg",
+      "spicy": 0,
+      "signature": true,
+      "available": true,
+      "chef": "Leon"
+    },
+    {
+      "name": "洋葱牛肉",
+      "category": "热菜",
+      "description": "非常下饭。",
+      "image": "images/beef-onions.jpg",
+      "spicy": 0,
+      "signature": false,
+      "available": true,
+      "chef": "Leon"
+    },
+    {
       "name": "彩椒牛肉",
       "category": "热菜",
       "description": "红黄彩椒配嫩滑牛肉，色香味俱全。",
@@ -80,6 +100,16 @@
       "signature": true,
       "available": true,
       "chef": "Thomas"
+    },
+    {
+      "name": "方飞卧",
+      "category": "主食",
+      "description": "汤汁浓郁。",
+      "image": "images/scallion-ramen.jpg",
+      "spicy": 0,
+      "signature": true,
+      "available": true,
+      "chef": "Leon"
     },
     {
       "name": "酱油炒面",
