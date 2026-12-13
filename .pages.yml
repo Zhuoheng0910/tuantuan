@@ -70,6 +70,16 @@ content:
           - { name: image, label: 照片（可不传）, type: image }
           - { name: favorite, label: 窝主推荐, type: boolean }
           - { name: friendFavorite, label: 窝主朋友推荐, type: boolean }
+          - { name: alias, label: 别名 / 中文名（可不填）, type: string }
+          - name: rules
+            label: 详细规则（点开卡片后显示）
+            type: object
+            list: true
+            fields:
+              - { name: title, label: 小标题（如 游戏目标）, type: string }
+              - { name: text, label: 内容（每行以「- 」开头会显示成列表）, type: text }
+          - { name: playUrl, label: 线上游戏链接（可不填）, type: string }
+          - { name: playLabel, label: 线上链接按钮文字（如 在 Board Game Arena 上玩）, type: string }
 
   - name: site
     label: 网站信息

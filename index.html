@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>团团窝</title>
   <meta name="description" content="团团窝 · 团团厨房与团团牌局">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23d9622b'/><text x='50' y='69' font-size='54' text-anchor='middle' fill='%23fff8ec' font-family='serif'>团</text></svg>">
@@ -73,6 +73,12 @@
   </main>
 
   <footer><span class="seal">团</span><p data-site="footer"></p></footer>
+
+  <!-- 桌游详情弹窗：内容由 app.js 根据 data/games.json 填充 -->
+  <dialog class="sheet" id="game-dialog" aria-labelledby="game-dialog-title">
+    <button class="sheet-close" type="button" aria-label="关闭">×</button>
+    <div class="sheet-body"></div>
+  </dialog>
   <script src="app.js"></script>
 </body>
 </html>
